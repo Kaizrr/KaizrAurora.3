@@ -3245,18 +3245,9 @@
 /turf/simulated/floor/tiled,
 /area/horizon/hallway/primary/deck_3/central)
 "aue" = (
-/obj/effect/floor_decal/industrial/hatch/yellow{
-	dir = 1
+/turf/unsimulated/floor/stairs{
+	dir = 4
 	},
-/obj/structure/machinery/door/airlock/external{
-	dir = 4;
-	frequency = 1337;
-	icon_state = "door_locked";
-	id_tag = "merchant_station_door";
-	locked = 1
-	},
-/obj/effect/map_effect/marker/access/req_all/merchant,
-/turf/simulated/floor/tiled/dark/full,
 /area/merchant_station/warehouse)
 "aug" = (
 /obj/effect/floor_decal/corner/dark_blue{
@@ -7430,6 +7421,9 @@
 	dir = 1
 	},
 /obj/structure/machinery/light,
+/obj/effect/floor_decal/spline/plain{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/dark,
 /area/merchant_station/warehouse)
 "aXO" = (
@@ -7488,6 +7482,19 @@
 /obj/effect/map_effect/marker/access/req_all/atmospherics,
 /turf/simulated/floor/tiled/dark/full,
 /area/horizon/engineering/atmos/storage)
+"aYc" = (
+/obj/effect/floor_decal/industrial/warning,
+/obj/effect/floor_decal/corner/dark_blue{
+	dir = 1
+	},
+/obj/structure/machinery/light,
+/obj/effect/map_effect/marker/airlock/docking/merchant,
+/obj/effect/map_effect/marker_helper/airlock/interior,
+/obj/structure/machinery/embedded_controller/radio/simple_docking_controller{
+	pixel_y = -32
+	},
+/turf/simulated/floor/tiled/dark,
+/area/merchant_station/warehouse)
 "aYf" = (
 /obj/structure/machinery/door/firedoor{
 	dir = 4
@@ -12888,19 +12895,17 @@
 /turf/simulated/floor/tiled/full,
 /area/horizon/operations/warehouse)
 "bGC" = (
-/obj/structure/machinery/door/airlock/external{
-	dir = 1;
-	frequency = 1337;
-	icon_state = "door_locked";
-	id_tag = "merchant_shuttle_hatch";
-	name = "Ship External Access"
-	},
-/obj/effect/map_effect/marker/access/req_all/merchant,
 /obj/structure/machinery/door/blast/shutters/open{
 	id = "merchant_airlock";
 	name = "external airlock shutter"
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/structure/machinery/access_button{
+	pixel_x = -32
+	},
+/obj/effect/map_effect/marker/airlock/shuttle/merchant,
+/obj/effect/map_effect/marker_helper/airlock/exterior,
+/obj/structure/machinery/door/airlock/external,
 /turf/simulated/floor/tiled/full,
 /area/shuttle/merchant)
 "bGD" = (
@@ -14232,6 +14237,7 @@
 /obj/structure/machinery/atmospherics/unary/vent_pump/high_volume{
 	dir = 8
 	},
+/obj/effect/map_effect/marker/airlock/shuttle/merchant,
 /turf/simulated/floor/tiled,
 /area/shuttle/merchant)
 "bOV" = (
@@ -14924,6 +14930,16 @@
 	},
 /turf/simulated/floor/tiled,
 /area/horizon/hallway/primary/deck_1/central)
+"bUo" = (
+/obj/structure/lattice/catwalk,
+/obj/structure/machinery/airlock_sensor/airlock_exterior{
+	pixel_x = 32;
+	pixel_y = -11
+	},
+/obj/effect/map_effect/marker/airlock/shuttle/merchant,
+/obj/effect/map_effect/marker_helper/airlock/exterior,
+/turf/simulated/floor/airless,
+/area/shuttle/merchant)
 "bUq" = (
 /obj/structure/table/reinforced/wood,
 /obj/item/reagent_containers/food/drinks/shaker{
@@ -34445,19 +34461,6 @@
 	},
 /turf/simulated/floor/tiled/dark/full,
 /area/horizon/shuttle/intrepid/starboard_nacelle)
-"enb" = (
-/obj/effect/floor_decal/spline/plain/black{
-	dir = 1
-	},
-/obj/structure/machinery/embedded_controller/radio/simple_docking_controller{
-	dir = 1;
-	frequency = 1337;
-	id_tag = "merchant_station";
-	tag_door = "merchant_station_door";
-	pixel_x = 32
-	},
-/turf/simulated/floor/tiled/dark,
-/area/merchant_station/warehouse)
 "ene" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 9
@@ -43306,15 +43309,6 @@
 	},
 /turf/simulated/floor/tiled,
 /area/horizon/engineering/hallway/fore)
-"fxs" = (
-/obj/structure/machinery/light/floor{
-	dir = 1
-	},
-/obj/effect/floor_decal/spline/plain/black{
-	dir = 4
-	},
-/turf/simulated/floor/wood/walnut,
-/area/merchant_station/warehouse)
 "fxt" = (
 /obj/effect/decal/fake_object{
 	dir = 1;
@@ -50443,6 +50437,7 @@
 /obj/structure/machinery/light{
 	dir = 4
 	},
+/obj/effect/map_effect/marker/airlock/shuttle/merchant,
 /turf/simulated/floor/tiled/dark/full,
 /area/shuttle/merchant)
 "gtq" = (
@@ -68574,15 +68569,10 @@
 /turf/simulated/floor/tiled/dark,
 /area/horizon/maintenance/deck_2/wing/port/nacelle)
 "iKj" = (
-/obj/structure/machinery/door/airlock/external{
-	dir = 1;
-	frequency = 1337;
-	icon_state = "door_locked";
-	id_tag = "merchant_shuttle_hatch";
-	name = "Ship External Access"
-	},
-/obj/effect/map_effect/marker/access/req_all/merchant,
 /obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/effect/map_effect/marker/airlock/shuttle/merchant,
+/obj/effect/map_effect/marker_helper/airlock/interior,
+/obj/structure/machinery/door/airlock/external,
 /turf/simulated/floor/tiled/full,
 /area/shuttle/merchant)
 "iKk" = (
@@ -78911,6 +78901,7 @@
 /obj/structure/machinery/light{
 	dir = 4
 	},
+/obj/effect/map_effect/marker/airlock/docking/merchant,
 /turf/simulated/floor/tiled/dark,
 /area/merchant_station/warehouse)
 "kai" = (
@@ -79044,14 +79035,6 @@
 /turf/simulated/floor/tiled/white,
 /area/horizon/rnd/xenobiology)
 "kaW" = (
-/obj/structure/machinery/door/airlock/external{
-	dir = 1;
-	frequency = 1337;
-	icon_state = "door_locked";
-	id_tag = "merchant_shuttle_hatch";
-	name = "Ship External Access"
-	},
-/obj/effect/map_effect/marker/access/req_all/merchant,
 /obj/structure/machinery/door/blast/shutters/open{
 	id = "merchant_airlock";
 	name = "external airlock shutter"
@@ -79063,6 +79046,9 @@
 	name = "external airlock shutter";
 	pixel_x = 28
 	},
+/obj/effect/map_effect/marker/airlock/shuttle/merchant,
+/obj/effect/map_effect/marker_helper/airlock/exterior,
+/obj/structure/machinery/door/airlock/external,
 /turf/simulated/floor/tiled/full,
 /area/shuttle/merchant)
 "kbi" = (
@@ -82645,6 +82631,8 @@
 	dir = 1
 	},
 /obj/random/dirt_75,
+/obj/effect/map_effect/marker/airlock/shuttle/merchant,
+/obj/effect/map_effect/marker_helper/airlock/out,
 /turf/simulated/floor/tiled,
 /area/shuttle/merchant)
 "kyS" = (
@@ -84822,12 +84810,6 @@
 	},
 /turf/simulated/floor/tiled,
 /area/horizon/crew/vacantoffice)
-"kLt" = (
-/obj/effect/floor_decal/spline/plain/black{
-	dir = 4
-	},
-/turf/simulated/floor/wood/walnut,
-/area/merchant_station/warehouse)
 "kLx" = (
 /obj/structure/flora/ausbushes/fullgrass,
 /obj/effect/floor_decal/spline/plain{
@@ -95322,6 +95304,10 @@
 	icon_state = "wood"
 	},
 /area/centcom/control)
+"mej" = (
+/obj/structure/lattice/catwalk,
+/turf/simulated/floor/airless,
+/area/shuttle/merchant)
 "mel" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 8
@@ -118898,15 +118884,10 @@
 /turf/simulated/floor/wood,
 /area/horizon/service/mess_hall)
 "pef" = (
-/obj/structure/machinery/door/airlock/external{
-	dir = 1;
-	frequency = 1337;
-	icon_state = "door_locked";
-	id_tag = "merchant_station_door";
-	locked = 1
-	},
-/obj/effect/map_effect/marker/access/req_all/merchant,
 /obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/effect/map_effect/marker/airlock/docking/merchant,
+/obj/effect/map_effect/marker_helper/airlock/exterior,
+/obj/structure/machinery/door/airlock/external,
 /turf/simulated/floor/tiled/dark/full,
 /area/merchant_station/warehouse)
 "pel" = (
@@ -122909,19 +122890,14 @@
 /turf/template_noop,
 /area/template_noop)
 "pEA" = (
-/obj/structure/machinery/door/airlock/external{
-	dir = 1;
-	frequency = 1337;
-	icon_state = "door_locked";
-	id_tag = "merchant_station_door";
-	locked = 1
-	},
-/obj/effect/map_effect/marker/access/req_all/merchant,
 /obj/effect/floor_decal/industrial/hatch/yellow,
 /obj/effect/floor_decal/industrial/hatch/yellow,
 /obj/effect/shuttle_landmark/merchant/start{
 	dir = 1
 	},
+/obj/effect/map_effect/marker/airlock/docking/merchant,
+/obj/effect/map_effect/marker_helper/airlock/exterior,
+/obj/structure/machinery/door/airlock/external,
 /turf/simulated/floor/tiled/dark/full,
 /area/merchant_station/warehouse)
 "pED" = (
@@ -124655,6 +124631,16 @@
 	dir = 8
 	},
 /obj/structure/machinery/meter,
+/obj/structure/machinery/airlock_sensor{
+	pixel_x = -32;
+	dir = 4
+	},
+/obj/structure/machinery/embedded_controller/radio/airlock/docking_port{
+	pixel_x = -32;
+	pixel_y = 12;
+	dir = 8
+	},
+/obj/effect/map_effect/marker/airlock/shuttle/merchant,
 /turf/simulated/floor/tiled,
 /area/shuttle/merchant)
 "pQX" = (
@@ -130326,6 +130312,7 @@
 "qCO" = (
 /obj/structure/closet/firecloset,
 /obj/effect/floor_decal/industrial/outline/firefighting_closet,
+/obj/effect/map_effect/marker/airlock/shuttle/merchant,
 /turf/simulated/floor/tiled/dark/full,
 /area/shuttle/merchant)
 "qCS" = (
@@ -134916,6 +134903,7 @@
 /obj/effect/floor_decal/corner/dark_blue{
 	dir = 1
 	},
+/obj/effect/map_effect/marker/airlock/docking/merchant,
 /turf/simulated/floor/tiled/dark,
 /area/merchant_station/warehouse)
 "rev" = (
@@ -137388,6 +137376,7 @@
 	dir = 1
 	},
 /obj/effect/floor_decal/corner/dark_blue,
+/obj/effect/map_effect/marker/airlock/docking/merchant,
 /turf/simulated/floor/tiled/dark,
 /area/merchant_station/warehouse)
 "ruu" = (
@@ -138516,6 +138505,14 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/horizon/engineering/atmos/storage)
+"rBW" = (
+/obj/effect/floor_decal/industrial/warning{
+	dir = 1
+	},
+/obj/effect/floor_decal/corner/dark_blue,
+/obj/effect/map_effect/marker/airlock/docking/merchant,
+/turf/simulated/floor/tiled/dark,
+/area/merchant_station/warehouse)
 "rBX" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
@@ -140516,15 +140513,10 @@
 /area/horizon/service/bar)
 "rOU" = (
 /obj/effect/floor_decal/industrial/hatch/yellow,
-/obj/structure/machinery/door/airlock/external{
-	dir = 1;
-	frequency = 1337;
-	icon_state = "door_locked";
-	id_tag = "merchant_shuttle_hatch";
-	name = "Ship External Access"
-	},
-/obj/effect/map_effect/marker/access/req_all/merchant,
 /obj/structure/machinery/atmospherics/pipe/simple/hidden,
+/obj/effect/map_effect/marker/airlock/shuttle/merchant,
+/obj/effect/map_effect/marker_helper/airlock/interior,
+/obj/structure/machinery/door/airlock/external,
 /turf/simulated/floor/tiled/full,
 /area/shuttle/merchant)
 "rOZ" = (
@@ -176387,6 +176379,19 @@
 	},
 /turf/simulated/floor/tiled/dark/full,
 /area/horizon/hangar/operations)
+"wor" = (
+/obj/effect/floor_decal/industrial/warning{
+	dir = 1
+	},
+/obj/effect/floor_decal/corner/dark_blue,
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/obj/effect/floor_decal/spline/plain{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/dark,
+/area/merchant_station/warehouse)
 "woB" = (
 /obj/structure/window/reinforced/crescent{
 	dir = 4
@@ -183356,6 +183361,17 @@
 /obj/effect/floor_decal/industrial/warning/corner{
 	dir = 8
 	},
+/obj/structure/machinery/airlock_sensor/airlock_interior{
+	pixel_y = 32;
+	pixel_x = 15
+	},
+/obj/structure/machinery/access_button{
+	dir = 1;
+	pixel_x = 15;
+	pixel_y = 25
+	},
+/obj/effect/map_effect/marker/airlock/shuttle/merchant,
+/obj/effect/map_effect/marker_helper/airlock/interior,
 /turf/simulated/floor/tiled,
 /area/shuttle/merchant)
 "xfr" = (
@@ -184978,6 +184994,8 @@
 	dir = 8
 	},
 /obj/structure/machinery/atmospherics/unary/vent_pump/high_volume,
+/obj/effect/map_effect/marker/airlock/shuttle/merchant,
+/obj/effect/map_effect/marker_helper/airlock/out,
 /turf/simulated/floor/tiled,
 /area/shuttle/merchant)
 "xqm" = (
@@ -187584,6 +187602,17 @@
 	},
 /turf/simulated/floor/plating,
 /area/horizon/engineering/atmos/air)
+"xHp" = (
+/obj/effect/floor_decal/industrial/hatch/yellow{
+	dir = 1
+	},
+/obj/effect/map_effect/marker/airlock/docking/merchant,
+/obj/effect/map_effect/marker_helper/airlock/interior,
+/obj/structure/machinery/door/airlock/external{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/dark/full,
+/area/merchant_station/warehouse)
 "xHt" = (
 /obj/structure/cable/green{
 	icon_state = "1-8"
@@ -446514,9 +446543,9 @@ oTp
 oTp
 mQc
 sMY
-fxs
-kLt
-enb
+tfC
+tfC
+hBv
 jWl
 mMg
 osV
@@ -447028,7 +447057,7 @@ htu
 lbD
 oKD
 oKD
-nZo
+wor
 aXM
 hpz
 eSV
@@ -448314,11 +448343,11 @@ oKD
 lbD
 oKD
 nZo
-aXM
+aYc
 hpz
 eSV
 eSV
-eSV
+bUo
 ygL
 eJJ
 ggn
@@ -448570,8 +448599,8 @@ egT
 lbD
 chm
 hpz
-efA
-cRi
+xHp
+xHp
 hpz
 bqx
 bqx
@@ -448827,7 +448856,7 @@ gLh
 lbD
 chm
 hpz
-efA
+rBW
 ruo
 pef
 bGC
@@ -449860,7 +449889,7 @@ eSV
 eSV
 eSV
 eSV
-eSV
+mej
 ygL
 ayh
 nwO
